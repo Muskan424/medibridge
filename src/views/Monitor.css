@@ -1,0 +1,107 @@
+.vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.vital-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vital-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+}
+
+.vital-card--normal::after  { background: var(--green);  }
+.vital-card--warning::after { background: var(--amber);  }
+.vital-card--alert::after   { background: var(--coral);  }
+
+.vital-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text3);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vital-value {
+  font-family: 'DM Serif Display', serif;
+  font-size: 30px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.vital-unit {
+  font-size: 12px;
+  color: var(--text3);
+  margin-left: 4px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+}
+
+.vital-status {
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.vital-status--normal  { color: var(--green); }
+.vital-status--warning { color: var(--amber); }
+.vital-status--alert   { color: var(--coral); }
+
+.chart-panel {
+  margin-bottom: 14px;
+}
+
+.chart-note {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 8px;
+  text-align: right;
+}
+
+.alert-item {
+  display: flex;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.alert-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.alert-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.alert-dot--red   { background: var(--coral); }
+.alert-dot--amber { background: var(--amber); }
+.alert-dot--green { background: var(--green); }
+
+.alert-text {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.alert-time {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 3px;
+}

@@ -1,0 +1,120 @@
+.diag-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.symptom-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 4px;
+}
+
+.symptom-chip {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  color: var(--text2);
+  background: var(--surface2);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.symptom-chip:hover:not(.selected) {
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+
+.symptom-chip.selected {
+  background: var(--teal-lt);
+  border-color: var(--teal);
+  color: var(--teal);
+  font-weight: 500;
+}
+
+.selected-count {
+  font-size: 11px;
+  color: var(--teal);
+  font-weight: 600;
+  margin-bottom: 14px;
+  margin-top: -4px;
+}
+
+/* ---- Results ---- */
+.result-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+  animation: fadeInUp 0.3s ease both;
+}
+
+.result-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.confidence-bar-wrap {
+  margin-bottom: 10px;
+}
+
+.confidence-label-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text3);
+  margin-bottom: 5px;
+}
+
+.confidence-bar {
+  height: 5px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.confidence-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.8s ease;
+}
+
+.fill--high { background: var(--green);  }
+.fill--med  { background: var(--amber);  }
+.fill--low  { background: var(--coral);  }
+
+.result-detail {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.result-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.rtag {
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rtag--urgent  { background: var(--coral-lt);  color: var(--coral);  }
+.rtag--monitor { background: var(--amber-lt);  color: var(--amber);  }
+.rtag--routine { background: var(--green-lt);  color: var(--green);  }

@@ -1,0 +1,118 @@
+.checkin-sub {
+  font-size: 13px;
+  color: var(--text2);
+  margin-bottom: 14px;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.mood-btn {
+  padding: 10px 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: var(--surface2);
+  font-family: 'DM Sans', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.mood-btn:hover {
+  background: var(--teal-lt);
+  border-color: var(--teal);
+}
+
+.mood-btn.selected {
+  background: var(--teal-lt);
+  border-color: var(--teal);
+}
+
+.mood-emoji {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mood-label-text {
+  font-size: 10px;
+  color: var(--text3);
+}
+
+.mood-btn.selected .mood-label-text {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.mood-suggestion {
+  background: var(--green-lt);
+  border: 1px solid rgba(42,125,62,0.2);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.6;
+  margin-top: 14px;
+  animation: fadeInUp 0.25s ease;
+}
+
+/* Resources */
+.resource-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: var(--surface);
+}
+
+.resource-item:hover {
+  background: var(--surface2);
+  border-color: var(--border-strong);
+}
+
+.resource-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.resource-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.resource-sub {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+/* Wellness tip */
+.wellness-tip {
+  background: var(--purple-lt) !important;
+  border-color: rgba(94, 61, 181, 0.2) !important;
+}
+
+.tip-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+  margin-bottom: 7px;
+}
+
+.tip-body {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.65;
+}
